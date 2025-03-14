@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Insert Coin</string>
+    <string name="title_activity_main">Insert Coin</string>
+    <string name="package_name">com.insertcoin.app</string>
+    <string name="custom_url_scheme">com.insertcoin.app</string>
+</resources>

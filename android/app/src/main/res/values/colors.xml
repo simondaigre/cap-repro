@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <color tools:ignore="UnusedResources" name="colorPrimary">#0899ff</color>
+    <color tools:ignore="UnusedResources" name="colorPrimaryDark">#0899ff</color>
+    <color tools:ignore="UnusedResources" name="colorAccent">#0899ff</color>
+</resources>
